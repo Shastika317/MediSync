@@ -1,0 +1,42 @@
+body{
+    background:#eef5ff;
+    font-family:Arial,sans-serif;
+}
+
+.doctor-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.doctor-card{
+    background:white;
+    width:450px;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+.doctor-card h1{
+    text-align:center;
+    color:#0d6efd;
+    margin-bottom:30px;
+}
+
+.doctor-card p{
+    font-size:20px;
+    margin:15px 0;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    background:#0d6efd;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+    margin-top:20px;
+}

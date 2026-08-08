@@ -1,0 +1,46 @@
+body{
+    background:#eef5ff;
+    font-family:Arial,sans-serif;
+}
+
+.summary-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.summary-card{
+    width:650px;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+.summary-card h1{
+    text-align:center;
+    color:#0d6efd;
+}
+
+.summary-card h3{
+    margin-top:20px;
+    color:#333;
+}
+
+.summary-card p,
+.summary-card li{
+    font-size:18px;
+}
+
+.summary-card button{
+    width:100%;
+    padding:15px;
+    background:#28a745;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+    margin-top:20px;
+}
